@@ -1,0 +1,109 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  width: 250px;
+  margin: 16px;
+  display: inline-block;
+  vertical-align: top;
+  background: #333;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0002;
+  padding: 0;
+  overflow: hidden;
+}
+
+.card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+  display: block;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-title {
+  font-size: 20px;
+  margin: 0 0 8px 0;
+}
+
+.card-price {
+  margin: 0 0 12px 0;
+  color: #aaa;
+}
+
+.favorite-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 28px;
+  color: #888;
+  transition: color 0.2s;
+}
+.favorite-btn.favorited {
+  color: red;
+}
+
+.category-bar {
+  margin-bottom: 24px;
+}
+.category-btn {
+  margin: 4px;
+  padding: 8px 16px;
+  background: #222;
+  color: #aaa;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 400;
+  transition: background 0.2s;
+}
+.category-btn.selected {
+  background: #646cff;
+  color: #fff;
+  font-weight: 700;
+}
+.no-products {
+  color: #aaa;
+  margin-top: 32px;
+}
+}
+
+.read-the-docs {
+  color: #888;
+}
